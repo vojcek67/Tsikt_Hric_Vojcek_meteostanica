@@ -1,0 +1,21 @@
+# Virtuálne prostredie
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+
+# Databáza DuckDB (vytvorí sa automaticky pri štarte servera)
+*.duckdb
+*.duckdb.wal
+
+# OS
+.DS_Store
+Thumbs.db
